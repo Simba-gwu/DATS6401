@@ -3,9 +3,18 @@
 Date: 2026-12-14. Model `nextday-demand-rf-1.0.0+data.09c9e89da405`. Trained
 with Python 3.12.13, scikit-learn 1.9.0, numpy 2.5.2 and pandas 3.0.5.
 
-All numbers below are copied from `final_project/server/model/model_metadata.json`
+All numbers below come from `final_project/server/model/model_metadata.json`
 and `evaluation.json`, which `train_model.py` writes. Running the training
 script again gave identical metrics and identical evaluation data (seed 42).
+
+**Rounding.** Every value in this report is rounded once, to 3 decimals, from the
+unrounded calculation. The JSON files store values already rounded to 4 decimals,
+so a stored value that ends in 5 is not re-rounded: it is checked against the
+unrounded calculation instead. Two values were corrected on 2026-12-15 for this
+reason:
+
+* test calibration error 0.0564765 → **0.056** (was 0.057)
+* casual test Brier score 0.1624934 → **0.162** (was 0.163)
 
 ## 1. Task and data
 
@@ -68,10 +77,10 @@ and `sqrt` features per split, with validation log loss 0.3377 and ROC-AUC
 | Category | Accuracy | Precision | Recall | F1 | ROC-AUC | Brier | Observed high | Predicted high |
 |---|---|---|---|---|---|---|---|---|
 | Member | 0.885 | 0.877 | 0.960 | 0.917 | 0.917 | 0.094 | 0.661 | 0.724 |
-| Casual | 0.737 | 0.636 | 0.900 | 0.745 | 0.871 | 0.163 | 0.428 | 0.605 |
+| Casual | 0.737 | 0.636 | 0.900 | 0.745 | 0.871 | 0.162 | 0.428 | 0.605 |
 
 **Calibration.** The expected calibration error, over 10 equal-width bins, is
-0.085 on validation and 0.057 on test. On test, the 0.5–0.6, 0.6–0.7 and 0.7–0.8
+0.085 on validation and 0.056 on test. On test, the 0.5–0.6, 0.6–0.7 and 0.7–0.8
 bins were observed high 41%, 57% and 64% of the time. Their mean predicted
 probabilities were 0.56, 0.65 and 0.75, so mid-range probabilities run high.
 

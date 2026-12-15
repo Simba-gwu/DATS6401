@@ -582,7 +582,7 @@ achieved at the cost of lower precision (0.767).
 
 * Every prediction comes with P(high) and P(low). This is the share of the 500
   trees that vote for each class, not a guaranteed frequency.
-* On the test set, the expected calibration error is **0.057** (10 bins).
+* On the test set, the expected calibration error is **0.056** (10 bins).
 * Mid-range probabilities are over-confident. Days given a mean predicted
   probability of 0.56, 0.65 and 0.75 were observed high only 41%, 57% and 64%
   of the time.

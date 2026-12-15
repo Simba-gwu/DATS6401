@@ -1272,6 +1272,22 @@ def fmt_thr(v: float) -> str:
     return f"{v:,.0f}" if float(v).is_integer() else f"{v:,.1f}"
 
 
+def ece_from_predictions(ev: dict, split: str) -> float:
+    """Expected calibration error from the server's per-day held-out predictions.
+
+    Same definition as train_model.py (10 equal-width bins, row-weighted |mean P - observed share|).
+    The stored summary value is already rounded to 4 decimals (0.0565 for test), and rounding that
+    again to 3 decimals gives 0.057; the unrounded value is 0.05648, i.e. 0.056. Recomputing from the
+    predictions keeps the "round once" rule used everywhere else in the app.
+    """
+    hp = [r for r in ev["held_out_predictions"] if r["split"] == split]
+    p = np.array([r["p_high"] for r in hp], dtype=float)
+    y = np.array([r["observed_high"] for r in hp], dtype=float)
+    idx = np.clip(np.digitize(p, np.linspace(0, 1, 11)[1:-1]), 0, 9)
+    return float(sum((idx == b).sum() / len(y) * abs(p[idx == b].mean() - y[idx == b].mean())
+                     for b in range(10) if (idx == b).any()))
+
+
 MODEL_NAMES = {"random_forest": "Random Forest", "logistic_regression": "Logistic regression",
                "persistence": "Persistence (yesterday's level)", "majority_class": "Majority class"}
 
@@ -1514,7 +1530,7 @@ with tab6:
             cb = pd.DataFrame(cal["bins"])
             chart_title(f"Calibration, Random Forest, {split_sel} period",
                         f"Do days given probability p turn out high p of the time? Expected calibration error "
-                        f"{cal['expected_calibration_error']:.3f}. Marker size = number of rows.")
+                        f"{ece_from_predictions(ev, split_sel):.3f}. Marker size = number of rows.")
             fig = go.Figure()
             fig.add_trace(go.Scatter(x=[0, 1], y=[0, 1], mode="lines", name="Perfect calibration",
                                      line=dict(color="#9e9e9e", width=1.4, dash="dot"), hoverinfo="skip"))
