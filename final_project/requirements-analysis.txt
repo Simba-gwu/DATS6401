@@ -1,0 +1,5 @@
+# Extra dependency for the Phase 2 analysis script only (analyze_story.py):
+# assigns grid cells to DC / MD / VA using the Census state boundary file.
+# Not needed to run or deploy the Streamlit app.
+-r requirements.txt
+geopandas>=0.14

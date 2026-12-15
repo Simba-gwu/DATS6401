@@ -1,0 +1,81 @@
+rider,from,to,type,station_id,station_name,jurisdiction,before,after,change,pct
+member,2024,2025,largest_loss,31241,Thomas Circle,DC,14256,12366,-1890,-13.2576
+member,2024,2025,largest_loss,31232,7th & F St NW / National Portrait Gallery,DC,10706,8836,-1870,-17.4668
+member,2024,2025,largest_loss,31250,20th & L St NW,DC,7294,6015,-1279,-17.5350
+member,2024,2025,largest_loss,31533,Tanner Park,DC,12934,11741,-1193,-9.2238
+member,2024,2025,largest_loss,31298,15th & M St NW,DC,9604,8605,-999,-10.4019
+member,2024,2025,largest_loss,31620,5th & F St NW,DC,6274,5345,-929,-14.8071
+member,2024,2025,largest_loss,31289,Henry Bacon Dr & Lincoln Memorial Circle NW,DC,4450,3560,-890,-20.0000
+member,2024,2025,largest_loss,31260,23rd & E St NW,DC,5909,5146,-763,-12.9125
+member,2024,2025,largest_loss,31136,11th & Clifton St NW,DC,8894,8135,-759,-8.5338
+member,2024,2025,largest_loss,31258,Lincoln Memorial,DC,5285,4572,-713,-13.4910
+member,2024,2025,largest_gain,31245,7th & R St NW / Shaw Library,DC,6735,12349,5614,83.3556
+member,2024,2025,largest_gain,31532,4th & Florida Ave NE,DC,15164,20179,5015,33.0717
+member,2024,2025,largest_gain,31119,14th & Belmont St NW,DC,14649,19374,4725,32.2548
+member,2024,2025,largest_gain,31107,Lamont & Mt Pleasant NW,DC,15389,19274,3885,25.2453
+member,2024,2025,largest_gain,31401,14th & Quincy St NW,DC,9051,12818,3767,41.6197
+member,2024,2025,largest_gain,31600,5th & K St NW,DC,25329,29075,3746,14.7894
+member,2024,2025,largest_gain,31419,Georgia Ave & Morton St NW,DC,7295,10774,3479,47.6902
+member,2024,2025,largest_gain,31257,22nd & I St NW / Foggy Bottom,DC,10767,14145,3378,31.3736
+member,2024,2025,largest_gain,31623,Columbus Circle / Union Station,DC,33114,36473,3359,10.1437
+member,2024,2025,largest_gain,31295,Potomac & M St NW,DC,8762,12121,3359,38.3360
+member,2025,2026,largest_loss,31117,15th & Euclid St NW,DC,14772,12941,-1831,-12.3951
+member,2025,2026,largest_loss,31114,18th St & Wyoming Ave NW,DC,15430,13985,-1445,-9.3649
+member,2025,2026,largest_loss,31230,Metro Center / 12th & G St NW,DC,10238,8799,-1439,-14.0555
+member,2025,2026,largest_loss,31666,4th & G St SW,DC,11512,10110,-1402,-12.1786
+member,2025,2026,largest_loss,31125,15th & W St NW,DC,19487,18149,-1338,-6.8661
+member,2025,2026,largest_loss,31223,Convention Center / 7th & M St NW,DC,12640,11327,-1313,-10.3877
+member,2025,2026,largest_loss,31110,20th St & Florida Ave NW,DC,8028,6748,-1280,-15.9442
+member,2025,2026,largest_loss,31297,Virginia Ave & 25th St NW,DC,7181,5997,-1184,-16.4880
+member,2025,2026,largest_loss,31411,Georgia & Missouri Ave NW,DC,4348,3263,-1085,-24.9540
+member,2025,2026,largest_loss,31225,Wisconsin Ave & K St NW,DC,8801,7805,-996,-11.3169
+member,2025,2026,largest_gain,31124,14th & Irving St NW,DC,24193,33119,8926,36.8950
+member,2025,2026,largest_gain,31119,14th & Belmont St NW,DC,19374,22941,3567,18.4113
+member,2025,2026,largest_gain,31133,20th St & Columbia Rd NW,DC,11172,14602,3430,30.7018
+member,2025,2026,largest_gain,31135,16th & Harvard St NW,DC,13875,17090,3215,23.1712
+member,2025,2026,largest_gain,31236,37th & O St NW / Georgetown University,DC,17504,20716,3212,18.3501
+member,2025,2026,largest_gain,31400,Georgia & New Hampshire Ave NW,DC,10388,13524,3136,30.1887
+member,2025,2026,largest_gain,31623,Columbus Circle / Union Station,DC,36473,39439,2966,8.1320
+member,2025,2026,largest_gain,31201,15th & P St NW,DC,28438,31368,2930,10.3031
+member,2025,2026,largest_gain,31203,14th St & Rhode Island Ave NW,DC,18214,21091,2877,15.7955
+member,2025,2026,largest_gain,31419,Georgia Ave & Morton St NW,DC,10774,13558,2784,25.8400
+casual,2024,2025,largest_loss,31258,Lincoln Memorial,DC,23669,18483,-5186,-21.9105
+casual,2024,2025,largest_loss,31247,Jefferson Dr & 14th St SW,DC,19643,14821,-4822,-24.5482
+casual,2024,2025,largest_loss,31289,Henry Bacon Dr & Lincoln Memorial Circle NW,DC,17074,12662,-4412,-25.8405
+casual,2024,2025,largest_loss,31290,17th St & Independence Ave SW,DC,11912,9259,-2653,-22.2717
+casual,2024,2025,largest_loss,31978,Arlington National Cemetery,VA,8342,6377,-1965,-23.5555
+casual,2024,2025,largest_loss,31212,New Hampshire Ave & Ward Pl NW,DC,8001,6068,-1933,-24.1595
+casual,2024,2025,largest_loss,31240,Ohio Dr & West Basin Dr SW / MLK & FDR Memorials,DC,6390,4540,-1850,-28.9515
+casual,2024,2025,largest_loss,31249,Jefferson Memorial,DC,13488,11768,-1720,-12.7521
+casual,2024,2025,largest_loss,31646,Maine Ave & 9th St SW,DC,9051,7438,-1613,-17.8212
+casual,2024,2025,largest_loss,31102,11th & Kenyon St NW,DC,8893,7446,-1447,-16.2712
+casual,2024,2025,largest_gain,31245,7th & R St NW / Shaw Library,DC,3066,4939,1873,61.0894
+casual,2024,2025,largest_gain,31119,14th & Belmont St NW,DC,6551,7583,1032,15.7533
+casual,2024,2025,largest_gain,31604,3rd & H St NW,DC,3870,4704,834,21.5504
+casual,2024,2025,largest_gain,31257,22nd & I St NW / Foggy Bottom,DC,4214,5047,833,19.7674
+casual,2024,2025,largest_gain,31295,Potomac & M St NW,DC,5724,6514,790,13.8015
+casual,2024,2025,largest_gain,31234,20th & O St NW / Dupont South,DC,5333,6109,776,14.5509
+casual,2024,2025,largest_gain,31107,Lamont & Mt Pleasant NW,DC,7303,8078,775,10.6121
+casual,2024,2025,largest_gain,31619,Lincoln Park / 13th & East Capitol St NE,DC,3852,4517,665,17.2638
+casual,2024,2025,largest_gain,31113,Columbia Rd & Belmont St NW,DC,4443,5088,645,14.5172
+casual,2024,2025,largest_gain,31662,1st & K St NE,DC,5827,6430,603,10.3484
+casual,2025,2026,largest_loss,31277,17th & G St NW,DC,5866,3833,-2033,-34.6573
+casual,2025,2026,largest_loss,31295,Potomac & M St NW,DC,6514,4624,-1890,-29.0144
+casual,2025,2026,largest_loss,31646,Maine Ave & 9th St SW,DC,7438,5561,-1877,-25.2353
+casual,2025,2026,largest_loss,31600,5th & K St NW,DC,9350,7481,-1869,-19.9893
+casual,2025,2026,largest_loss,31243,4th & C St SW,DC,7065,5232,-1833,-25.9448
+casual,2025,2026,largest_loss,31202,14th & R St NW,DC,8497,6781,-1716,-20.1954
+casual,2025,2026,largest_loss,31114,18th St & Wyoming Ave NW,DC,7151,5462,-1689,-23.6191
+casual,2025,2026,largest_loss,31201,15th & P St NW,DC,9794,8229,-1565,-15.9792
+casual,2025,2026,largest_loss,31249,Jefferson Memorial,DC,11768,10205,-1563,-13.2818
+casual,2025,2026,largest_loss,31978,Arlington National Cemetery,VA,6377,4877,-1500,-23.5220
+casual,2025,2026,largest_gain,31124,14th & Irving St NW,DC,6871,8848,1977,28.7731
+casual,2025,2026,largest_gain,31289,Henry Bacon Dr & Lincoln Memorial Circle NW,DC,12662,13853,1191,9.4061
+casual,2025,2026,largest_gain,31119,14th & Belmont St NW,DC,7583,8673,1090,14.3743
+casual,2025,2026,largest_gain,31515,Fort Totten Metro,DC,3318,4092,774,23.3273
+casual,2025,2026,largest_gain,31400,Georgia & New Hampshire Ave NW,DC,3984,4647,663,16.6416
+casual,2025,2026,largest_gain,31532,4th & Florida Ave NE,DC,8634,9142,508,5.8837
+casual,2025,2026,largest_gain,31135,16th & Harvard St NW,DC,4888,5391,503,10.2905
+casual,2025,2026,largest_gain,31403,5th & Kennedy St NW,DC,969,1460,491,50.6708
+casual,2025,2026,largest_gain,31676,1st & Q St SW,DC,1140,1627,487,42.7193
+casual,2025,2026,largest_gain,31003,Crystal Dr & 15th St S,VA,1755,2235,480,27.3504

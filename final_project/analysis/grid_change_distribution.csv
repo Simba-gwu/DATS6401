@@ -1,0 +1,7 @@
+rider,from,to,cells_compared,share_of_cells_declining_pct,median_cell_pct_change,starts_in_compared_cells_share_pct
+member,2024,2025,245,11.4286,33.2469,98.8921
+member,2025,2026,299,73.2441,-23.6047,99.1057
+member,2024,2026,245,43.2653,7.9646,98.8921
+casual,2024,2025,216,44.4444,1.2989,97.0320
+casual,2025,2026,230,85.6522,-15.6848,96.9957
+casual,2024,2026,216,80.5556,-15.2627,97.0320

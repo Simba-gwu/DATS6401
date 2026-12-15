@@ -1,0 +1,4 @@
+rider,sustained_decline,decline_start,decline_end,decline_months,trough_month,trough_yoy_pct,lost_trips_in_decline_run,recovered_to_prior_year_from,latest_month,latest_yoy_pct,latest_index_vs_2024,yoy_change_trough_to_latest_pp,months_2026_at_or_above_2024,months_2026_at_or_above_2025,first_2026_month_at_or_above_2025,aug_oct_2026_vs_2025_pct,aug_oct_2026_vs_2024_pct
+member,True,2025-10,2026-07,10,2026-02,-33.2900,-494463,2026-08,2026-10,11.5500,102.4000,44.8400,9,3,2026-08,9.4300,9.2300
+casual,True,2025-06,2026-08,15,2026-02,-44.0500,-400244,2026-09,2026-10,0.6200,75.7000,44.6700,0,2,2026-09,-3.0900,-18.8400
+all,True,2025-09,2026-07,11,2026-02,-35.6600,-844533,2026-08,2026-10,8.3800,93.5000,44.0400,8,3,2026-08,5.5600,-0.5200

@@ -1,0 +1,115 @@
+{
+  "overall_status": "warn",
+  "checks": [
+    {
+      "check": "requested months published on official source",
+      "status": "pass",
+      "detail": "all published"
+    },
+    {
+      "check": "requested months processed",
+      "status": "pass",
+      "detail": "34 of 34 processed"
+    },
+    {
+      "check": "every raw row is either valid, excluded, or a removed duplicate",
+      "status": "pass",
+      "detail": "all files reconcile"
+    },
+    {
+      "check": "duplicate ride_id within a file",
+      "status": "pass",
+      "detail": "none found"
+    },
+    {
+      "check": "same ride published in two adjacent monthly files",
+      "status": "warn",
+      "detail": "checked 33 file boundaries; duplicates removed: {'202406': 141, '202605': 64}"
+    },
+    {
+      "check": "first file has no previous file to compare against",
+      "status": "info",
+      "detail": "202401 not compared with 2023-12; rides starting before the window are dropped anyway"
+    },
+    {
+      "check": "monthly file split convention",
+      "status": "info",
+      "detail": "split_by_end_time: 27 files; split_by_start_time: 7 files"
+    },
+    {
+      "check": "month boundaries where cross-midnight rides may be absent from the source",
+      "status": "warn",
+      "detail": "['202603->202604', '202609->202610']: rides starting late on the last day of the first month and ending in the next month are in neither file and cannot be recovered; at other boundaries, files split by end time carried 12\u2013188 cross-month rides, a rough guide to the size of each gap"
+    },
+    {
+      "check": "last day of window completeness",
+      "status": "pass",
+      "detail": "202610 is split_by_start_time; rides starting on its last day are included"
+    },
+    {
+      "check": "valid trips in files minus out-of-window = trips in app tables",
+      "status": "pass",
+      "detail": "17,871,304 - 0 = 17,871,304; tables: 17,871,304"
+    },
+    {
+      "check": "hourly total equals daily total",
+      "status": "pass",
+      "detail": "17,871,304 vs 17,871,304"
+    },
+    {
+      "check": "monthly total equals daily total",
+      "status": "pass",
+      "detail": "17,871,304 vs 17,871,304"
+    },
+    {
+      "check": "duration histogram total equals daily total",
+      "status": "pass",
+      "detail": "17,871,304 vs 17,871,304"
+    },
+    {
+      "check": "station departures equal trips with a start station",
+      "status": "pass",
+      "detail": "14,596,985 vs 14,596,985"
+    },
+    {
+      "check": "station arrivals equal trips with an end station",
+      "status": "pass",
+      "detail": "14,523,417 vs 14,523,417"
+    },
+    {
+      "check": "route totals equal station-to-station trips",
+      "status": "pass",
+      "detail": "13,018,226 vs 13,018,226"
+    },
+    {
+      "check": "kept routes cover share of station-to-station trips",
+      "status": "info",
+      "detail": "routes with >= 5 trips per month and rider type cover 25%\u201374% of those trips (overall 65%)"
+    },
+    {
+      "check": "trips without a start station are mapped on the dockless grid",
+      "status": "pass",
+      "detail": "3,274,319 of 3,274,319 (100.00%) have usable start coordinates"
+    },
+    {
+      "check": "rider types limited to member/casual",
+      "status": "pass",
+      "detail": "values: ['casual', 'member']"
+    },
+    {
+      "check": "every calendar day in the window has trips",
+      "status": "pass",
+      "detail": "no gaps"
+    },
+    {
+      "check": "unusually low days (under 25% of surrounding 29-day median)",
+      "status": "info",
+      "detail": "flagged for review, may be weather or data gaps (NOT interpreted): 2025-01-06 (1,798), 2026-01-25 (833), 2026-01-26 (938)"
+    },
+    {
+      "check": "stations with coordinates",
+      "status": "pass",
+      "detail": "912 of 912 stations geolocated"
+    }
+  ]
+}

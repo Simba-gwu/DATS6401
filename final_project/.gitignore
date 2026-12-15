@@ -1,0 +1,5 @@
+# Large or re-creatable pipeline files: never commit raw rides.
+data/raw/
+data/interim/
+*.zip.part
+__pycache__/

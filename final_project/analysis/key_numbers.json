@@ -1,0 +1,122 @@
+{
+  "verification": {
+    "validation_overall_status": "warn",
+    "validation_failures": [],
+    "validation_warnings": [
+      "same ride published in two adjacent monthly files",
+      "month boundaries where cross-midnight rides may be absent from the source"
+    ],
+    "date_min": "2024-01-01",
+    "date_max": "2026-10-31",
+    "days_expected": 1035,
+    "days_present": 1035,
+    "rider_values": [
+      "casual",
+      "member"
+    ],
+    "bike_values": [
+      "classic_bike",
+      "electric_bike"
+    ],
+    "all_months_complete": true,
+    "total_trips": 17871304,
+    "share_trips_with_start_station": 0.8167834311363066
+  },
+  "janoct_2024_all": 5079094,
+  "janoct_2025_all": 5784528,
+  "janoct_2026_all": 5369402,
+  "janoct_2024_casual": 1761635,
+  "janoct_2025_casual": 1707788,
+  "janoct_2026_casual": 1516590,
+  "janoct_2024_member": 3317459,
+  "janoct_2025_member": 4076740,
+  "janoct_2026_member": 3852812,
+  "decline_recovery": [
+    {
+      "rider": "member",
+      "sustained_decline": true,
+      "decline_start": "2025-10",
+      "decline_end": "2026-07",
+      "decline_months": 10,
+      "trough_month": "2026-02",
+      "trough_yoy_pct": -33.29,
+      "lost_trips_in_decline_run": -494463,
+      "recovered_to_prior_year_from": "2026-08",
+      "latest_month": "2026-10",
+      "latest_yoy_pct": 11.55,
+      "latest_index_vs_2024": 102.4,
+      "yoy_change_trough_to_latest_pp": 44.84,
+      "months_2026_at_or_above_2024": 9,
+      "months_2026_at_or_above_2025": 3,
+      "first_2026_month_at_or_above_2025": "2026-08",
+      "aug_oct_2026_vs_2025_pct": 9.43,
+      "aug_oct_2026_vs_2024_pct": 9.23
+    },
+    {
+      "rider": "casual",
+      "sustained_decline": true,
+      "decline_start": "2025-06",
+      "decline_end": "2026-08",
+      "decline_months": 15,
+      "trough_month": "2026-02",
+      "trough_yoy_pct": -44.05,
+      "lost_trips_in_decline_run": -400244,
+      "recovered_to_prior_year_from": "2026-09",
+      "latest_month": "2026-10",
+      "latest_yoy_pct": 0.62,
+      "latest_index_vs_2024": 75.7,
+      "yoy_change_trough_to_latest_pp": 44.67,
+      "months_2026_at_or_above_2024": 0,
+      "months_2026_at_or_above_2025": 2,
+      "first_2026_month_at_or_above_2025": "2026-09",
+      "aug_oct_2026_vs_2025_pct": -3.09,
+      "aug_oct_2026_vs_2024_pct": -18.84
+    },
+    {
+      "rider": "all",
+      "sustained_decline": true,
+      "decline_start": "2025-09",
+      "decline_end": "2026-07",
+      "decline_months": 11,
+      "trough_month": "2026-02",
+      "trough_yoy_pct": -35.66,
+      "lost_trips_in_decline_run": -844533,
+      "recovered_to_prior_year_from": "2026-08",
+      "latest_month": "2026-10",
+      "latest_yoy_pct": 8.38,
+      "latest_index_vs_2024": 93.5,
+      "yoy_change_trough_to_latest_pp": 44.04,
+      "months_2026_at_or_above_2024": 8,
+      "months_2026_at_or_above_2025": 3,
+      "first_2026_month_at_or_above_2025": "2026-08",
+      "aug_oct_2026_vs_2025_pct": 5.56,
+      "aug_oct_2026_vs_2024_pct": -0.52
+    }
+  ],
+  "panel_stations": 696,
+  "stations_active_any_janoct": 912,
+  "grid_starts_share_of_trips_pct": {
+    "2024_casual": 100.0,
+    "2024_member": 100.0,
+    "2025_casual": 100.0,
+    "2025_member": 100.0,
+    "2026_casual": 100.0,
+    "2026_member": 100.0
+  },
+  "station_member_casual_change_correlation": {
+    "2024_2025": {
+      "stations": 378,
+      "spearman_member_vs_casual_pct_change": 0.48973369153516544
+    },
+    "2025_2026": {
+      "stations": 378,
+      "spearman_member_vs_casual_pct_change": 0.4270066244124612
+    }
+  },
+  "largest_monthly_drop_member_no_station": {
+    "month": "2025-08",
+    "pct": -61.76,
+    "from": 152628,
+    "to": 58358
+  }
+}

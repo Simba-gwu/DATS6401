@@ -1,0 +1,13 @@
+year,member_casual,in_panel,departures,share_pct
+2024,casual,False,90627,5.9094
+2024,casual,True,1442978,94.0906
+2024,member,False,107581,4.0374
+2024,member,True,2557020,95.9626
+2025,casual,False,106320,7.3584
+2025,casual,True,1338551,92.6416
+2025,member,False,177681,5.8812
+2025,member,True,2843501,94.1188
+2026,casual,False,123676,9.2985
+2026,casual,True,1206390,90.7015
+2026,member,False,273690,8.2712
+2026,member,True,3035261,91.7288

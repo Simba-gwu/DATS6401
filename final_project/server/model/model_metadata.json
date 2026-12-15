@@ -1,0 +1,430 @@
+{
+  "model_version": "nextday-demand-rf-1.0.0+data.09c9e89da405",
+  "model_type": "RandomForestClassifier",
+  "trained_at_utc": "2026-12-15T00:11:38Z",
+  "training_data": {
+    "file": "final_project/data/processed/daily_trips.parquet",
+    "sha256_prefix": "09c9e89da405",
+    "first_date": "2024-01-08",
+    "last_date": "2026-10-31"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5"
+  },
+  "target": {
+    "name": "high_demand",
+    "definition": "A day is 'high demand' for a rider category when that category's trips that day (all bike types, rides attributed to their start date) are at or above the category's median daily trips in the training period (2024-01-08 to 2025-06-30).",
+    "thresholds": {
+      "casual": {
+        "value": 5520.5,
+        "units": "trips per day (casual riders, all bike types)"
+      },
+      "member": {
+        "value": 11817.5,
+        "units": "trips per day (member riders, all bike types)"
+      }
+    }
+  },
+  "decision_rule": "Classify as high demand when the predicted probability of high demand is >= 0.5.",
+  "decision_probability": 0.5,
+  "features": [
+    {
+      "name": "is_member",
+      "label": "Rider category (member = 1)"
+    },
+    {
+      "name": "day_of_week",
+      "label": "Day of week"
+    },
+    {
+      "name": "is_weekend",
+      "label": "Weekend"
+    },
+    {
+      "name": "is_federal_holiday",
+      "label": "US federal holiday"
+    },
+    {
+      "name": "month",
+      "label": "Month"
+    },
+    {
+      "name": "day_of_year_sin",
+      "label": "Season (day of year, sine)"
+    },
+    {
+      "name": "day_of_year_cos",
+      "label": "Season (day of year, cosine)"
+    },
+    {
+      "name": "prev_day_trips",
+      "label": "Trips on the previous day"
+    },
+    {
+      "name": "prev_7day_avg_trips",
+      "label": "Average daily trips, previous 7 days"
+    },
+    {
+      "name": "same_weekday_last_week_trips",
+      "label": "Trips on the same weekday last week"
+    }
+  ],
+  "splits": {
+    "train": {
+      "start": "2024-01-08",
+      "end": "2025-06-30",
+      "rows": 1080,
+      "days": 540,
+      "high_share": {
+        "member": 0.5,
+        "casual": 0.5
+      }
+    },
+    "validation": {
+      "start": "2025-07-01",
+      "end": "2025-12-31",
+      "rows": 368,
+      "days": 184,
+      "high_share": {
+        "member": 0.6685,
+        "casual": 0.462
+      }
+    },
+    "test": {
+      "start": "2026-01-01",
+      "end": "2026-10-31",
+      "rows": 608,
+      "days": 304,
+      "high_share": {
+        "member": 0.6612,
+        "casual": 0.4276
+      }
+    }
+  },
+  "hyperparameters": {
+    "n_estimators": 500,
+    "random_state": 42,
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "selected_by": "lowest validation log loss over a 48-setting grid"
+  },
+  "metrics": {
+    "train": {
+      "random_forest": {
+        "n": 1080,
+        "observed_high_share": 0.5,
+        "predicted_high_share": 0.5407,
+        "accuracy": 0.9389,
+        "precision": 0.9058,
+        "recall": 0.9796,
+        "f1": 0.9413,
+        "roc_auc": 0.9899,
+        "brier": 0.0533,
+        "log_loss": 0.1967,
+        "confusion_matrix": {
+          "tn": 485,
+          "fp": 55,
+          "fn": 11,
+          "tp": 529
+        }
+      },
+      "logistic_regression": {
+        "n": 1080,
+        "observed_high_share": 0.5,
+        "predicted_high_share": 0.5231,
+        "accuracy": 0.8491,
+        "precision": 0.8336,
+        "recall": 0.8722,
+        "f1": 0.8525,
+        "roc_auc": 0.9268,
+        "brier": 0.1066,
+        "log_loss": 0.3397,
+        "confusion_matrix": {
+          "tn": 446,
+          "fp": 94,
+          "fn": 69,
+          "tp": 471
+        }
+      },
+      "persistence": {
+        "n": 1080,
+        "observed_high_share": 0.5,
+        "predicted_high_share": 0.4981,
+        "accuracy": 0.8167,
+        "precision": 0.8178,
+        "recall": 0.8148,
+        "f1": 0.8163,
+        "roc_auc": 0.8911,
+        "brier": 0.1833,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 442,
+          "fp": 98,
+          "fn": 100,
+          "tp": 440
+        }
+      },
+      "majority_class": {
+        "n": 1080,
+        "observed_high_share": 0.5,
+        "predicted_high_share": 0.0,
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "brier": 0.5,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 540,
+          "fp": 0,
+          "fn": 540,
+          "tp": 0
+        }
+      }
+    },
+    "validation": {
+      "random_forest": {
+        "n": 368,
+        "observed_high_share": 0.5652,
+        "predicted_high_share": 0.6957,
+        "accuracy": 0.8641,
+        "precision": 0.8086,
+        "recall": 0.9952,
+        "f1": 0.8922,
+        "roc_auc": 0.9431,
+        "brier": 0.1038,
+        "log_loss": 0.3377,
+        "confusion_matrix": {
+          "tn": 111,
+          "fp": 49,
+          "fn": 1,
+          "tp": 207
+        }
+      },
+      "logistic_regression": {
+        "n": 368,
+        "observed_high_share": 0.5652,
+        "predicted_high_share": 0.6766,
+        "accuracy": 0.8234,
+        "precision": 0.7871,
+        "recall": 0.9423,
+        "f1": 0.8578,
+        "roc_auc": 0.9225,
+        "brier": 0.1099,
+        "log_loss": 0.3457,
+        "confusion_matrix": {
+          "tn": 107,
+          "fp": 53,
+          "fn": 12,
+          "tp": 196
+        }
+      },
+      "persistence": {
+        "n": 368,
+        "observed_high_share": 0.5652,
+        "predicted_high_share": 0.5707,
+        "accuracy": 0.8261,
+        "precision": 0.8429,
+        "recall": 0.851,
+        "f1": 0.8469,
+        "roc_auc": 0.884,
+        "brier": 0.1739,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 127,
+          "fp": 33,
+          "fn": 31,
+          "tp": 177
+        }
+      },
+      "majority_class": {
+        "n": 368,
+        "observed_high_share": 0.5652,
+        "predicted_high_share": 0.0,
+        "accuracy": 0.4348,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "brier": 0.5652,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 160,
+          "fp": 0,
+          "fn": 208,
+          "tp": 0
+        }
+      }
+    },
+    "test": {
+      "random_forest": {
+        "n": 608,
+        "observed_high_share": 0.5444,
+        "predicted_high_share": 0.6645,
+        "accuracy": 0.8109,
+        "precision": 0.7673,
+        "recall": 0.9366,
+        "f1": 0.8435,
+        "roc_auc": 0.9022,
+        "brier": 0.1281,
+        "log_loss": 0.3926,
+        "confusion_matrix": {
+          "tn": 183,
+          "fp": 94,
+          "fn": 21,
+          "tp": 310
+        }
+      },
+      "logistic_regression": {
+        "n": 608,
+        "observed_high_share": 0.5444,
+        "predicted_high_share": 0.6102,
+        "accuracy": 0.8026,
+        "precision": 0.7844,
+        "recall": 0.8792,
+        "f1": 0.8291,
+        "roc_auc": 0.8895,
+        "brier": 0.1335,
+        "log_loss": 0.4027,
+        "confusion_matrix": {
+          "tn": 197,
+          "fp": 80,
+          "fn": 40,
+          "tp": 291
+        }
+      },
+      "persistence": {
+        "n": 608,
+        "observed_high_share": 0.5444,
+        "predicted_high_share": 0.5411,
+        "accuracy": 0.7928,
+        "precision": 0.8116,
+        "recall": 0.8066,
+        "f1": 0.8091,
+        "roc_auc": 0.8494,
+        "brier": 0.2072,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 215,
+          "fp": 62,
+          "fn": 64,
+          "tp": 267
+        }
+      },
+      "majority_class": {
+        "n": 608,
+        "observed_high_share": 0.5444,
+        "predicted_high_share": 0.0,
+        "accuracy": 0.4556,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.5,
+        "brier": 0.5444,
+        "log_loss": null,
+        "confusion_matrix": {
+          "tn": 277,
+          "fp": 0,
+          "fn": 331,
+          "tp": 0
+        }
+      }
+    }
+  },
+  "metrics_by_category": {
+    "validation": {
+      "member": {
+        "n": 184,
+        "observed_high_share": 0.6685,
+        "predicted_high_share": 0.7663,
+        "accuracy": 0.9022,
+        "precision": 0.8723,
+        "recall": 1.0,
+        "f1": 0.9318,
+        "roc_auc": 0.9315,
+        "brier": 0.0851,
+        "log_loss": 0.3039,
+        "confusion_matrix": {
+          "tn": 43,
+          "fp": 18,
+          "fn": 0,
+          "tp": 123
+        }
+      },
+      "casual": {
+        "n": 184,
+        "observed_high_share": 0.462,
+        "predicted_high_share": 0.625,
+        "accuracy": 0.8261,
+        "precision": 0.7304,
+        "recall": 0.9882,
+        "f1": 0.84,
+        "roc_auc": 0.943,
+        "brier": 0.1225,
+        "log_loss": 0.3714,
+        "confusion_matrix": {
+          "tn": 68,
+          "fp": 31,
+          "fn": 1,
+          "tp": 84
+        }
+      }
+    },
+    "test": {
+      "member": {
+        "n": 304,
+        "observed_high_share": 0.6612,
+        "predicted_high_share": 0.7237,
+        "accuracy": 0.8849,
+        "precision": 0.8773,
+        "recall": 0.9602,
+        "f1": 0.9169,
+        "roc_auc": 0.9165,
+        "brier": 0.0937,
+        "log_loss": 0.3103,
+        "confusion_matrix": {
+          "tn": 76,
+          "fp": 27,
+          "fn": 8,
+          "tp": 193
+        }
+      },
+      "casual": {
+        "n": 304,
+        "observed_high_share": 0.4276,
+        "predicted_high_share": 0.6053,
+        "accuracy": 0.7368,
+        "precision": 0.6359,
+        "recall": 0.9,
+        "f1": 0.7452,
+        "roc_auc": 0.8713,
+        "brier": 0.1625,
+        "log_loss": 0.4749,
+        "confusion_matrix": {
+          "tn": 107,
+          "fp": 67,
+          "fn": 13,
+          "tp": 117
+        }
+      }
+    }
+  },
+  "valid_input_range": {
+    "date_min": "2024-01-08",
+    "date_max": "2027-12-31",
+    "max_trips": 100000
+  },
+  "limitations": [
+    "No weather input. Rain, heat, snow and storms move daily ridership strongly, and the model cannot see them.",
+    "The model learns from 2024 to mid-2025. Ridership patterns changed later (casual trips in 2026 were well below 2024), so the probability can be miscalibrated for later periods.",
+    "Thresholds are fixed medians from the training period, so the share of 'high' days differs between periods.",
+    "Trips are counted, not people. Member and casual are payment categories, not trip purposes.",
+    "Probabilities come from the share of trees voting 'high'; check the calibration chart before reading them as exact frequencies.",
+    "Predictions describe association with past patterns, not causes."
+  ]
+}

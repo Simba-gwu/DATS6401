@@ -1,0 +1,13 @@
+year,member_casual,rideable_type,trips,share_pct,mean_duration_min
+2024,casual,classic_bike,851236,48.3208,28.5568
+2024,casual,electric_bike,910399,51.6792,16.4806
+2024,member,classic_bike,1530752,46.1423,12.6692
+2024,member,electric_bike,1786707,53.8577,12.1744
+2025,casual,classic_bike,722586,42.3112,27.2987
+2025,casual,electric_bike,985202,57.6888,15.2803
+2025,member,classic_bike,1460802,35.8326,12.3386
+2025,member,electric_bike,2615938,64.1674,12.2238
+2026,casual,classic_bike,469810,30.9780,25.9806
+2026,casual,electric_bike,1046780,69.0220,14.1987
+2026,member,classic_bike,1181595,30.6684,12.2573
+2026,member,electric_bike,2671217,69.3316,10.5623

@@ -1,0 +1,12 @@
+# Theme for the final-project app only (Streamlit reads this file from the
+# script's own folder; other apps in the repository are unaffected).
+[theme]
+base = "light"
+primaryColor = "#0f4a96"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f9"
+textColor = "#191919"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
